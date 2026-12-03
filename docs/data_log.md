@@ -58,3 +58,9 @@
   imports: hist gradient boosting {"learning_rate": 0.03, "max_depth": 3, "max_iter": 200, "l2_regularization": 0}
 - Full grid results: output/tables/validation_grid.csv; selection: output/models/selection.json.
 - Validation diagnostics (2022 only, no test data used): errors are dominated by small, volatile economies. Exports: mean error 22.5, median 10.8; |actual growth| median 18.4, 90th percentile 64.4, maximum 468.6 (Antigua and Barbuda); 20 largest economies MAE 7.3 (persistence 7.8), other 116 MAE 25.1 (persistence 30.2). Imports: mean 13.5, median 8.8; 20 largest MAE 7.3 (persistence 9.6), others 14.6 (19.3). No change to models or evaluation (pre-registered).
+
+## SDDS subscribers for R9 (data/manual/sdds_subscribers.csv), 2026-12-03
+- Source: IMF Dissemination Standards Bulletin Board (dsbb.imf.org), SDDS and SDDS Plus country lists, copied from the website on 2026-12-03 (country codes taken from each country's DSBB page link). 48 SDDS subscribers (the euro area aggregate excluded) and 32 SDDS Plus adherents (consistent with the IMF's statement that Mauritius, March 2026, was the 32nd). Both tiers count as reporters for R9. Saved before any test-period result was evaluated.
+
+## SDDS subscribers for R9 (data/manual/sdds_subscribers.csv), 2026-12-03
+- Source: IMF Dissemination Standards Bulletin Board (dsbb.imf.org), SDDS and SDDS Plus country lists, copied from the website on 2026-12-03 (country codes taken from each country's DSBB page link). 48 SDDS subscribers (the euro area aggregate excluded) and 32 SDDS Plus adherents (consistent with the IMF's statement that Mauritius, March 2026, was the 32nd). Both tiers count as reporters for R9. Saved before any test-period result was evaluated.

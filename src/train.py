@@ -170,11 +170,38 @@ def validate():
 
 
 def test_stage():
+    """Phase 9 predictions (D8, D9): the fixed tuned models and the baselines through every quarter of the test period."""
     required = [SELECTION, config.MANUAL / "country_flags.csv", config.MANUAL / "sdds_subscribers.csv"]
     missing = [str(p) for p in required if not p.exists()]
     if missing:
         raise SystemExit("Test stage locked: these must exist first (D9, D12, R9): " + ", ".join(missing))
-    raise SystemExit("Test stage not implemented yet: written once validation and the hand-built lists are done.")
+    sel = json.loads(SELECTION.read_text())
+    tq = quarters(config.TEST[0], config.TEST[1])
+    out_dir = config.OUTPUT / "predictions"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    trials = []
+    for flow in config.FLOWS:
+        table = pd.read_parquet(config.PROCESSED / f"model_table_{flow}.parquet")
+        features = [c for c in table.columns if c not in ID_COLS]
+        merged = None
+        for model_type, v in sel[flow]["tuned"].items():
+            p = run_scheme(table, features, model_type, v["params"], tq)
+            p = p.rename(columns={"pred": f"pred_{model_type}"})
+            if merged is None:
+                merged = p
+            else:
+                merged = merged.merge(p[["ISO3", "month", f"pred_{model_type}"]], on=["ISO3", "month"])
+            trials.append({"date": date.today().isoformat(), "phase": "Phase 9", "flow": flow,
+                           "variant": f"{model_type} {json.dumps(v['params'])}",
+                           "primary": model_type == sel[flow]["primary"], "period": "test 2023-2024"})
+            print(f"  {flow}: {model_type} done", flush=True)
+        merged["primary"] = sel[flow]["primary"]
+        merged.to_parquet(out_dir / f"test_{flow}.parquet", index=False)
+        print(f"Saved {out_dir / f'test_{flow}.parquet'}: {len(merged):,} country-months")
+    log = config.DOCS / "trial_log.csv"
+    old = pd.read_csv(log) if log.exists() and log.stat().st_size > 0 else pd.DataFrame()
+    pd.concat([old, pd.DataFrame(trials)], ignore_index=True).to_csv(log, index=False)
+    print(f"Trial log: {len(trials)} test-period variants recorded in {log}")
 
 
 def main():

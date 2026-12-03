@@ -1,0 +1,23 @@
+flow,check,note,n,countries,MAE_model,MAE_persistence,MAE_simple_ship,rel_MAE_vs_persistence,diff_vs_persistence,ci_lo,ci_hi,diff_vs_simple_ship,ci2_lo,ci2_hi,verdict
+exports,main,,3264.0,136.0,24.514,27.4495,30.4028,0.8931,-2.9355,-4.6116,-1.3354,-5.8888,-7.0199,-4.8476,holds
+exports,R1 official data through m-2,,3264.0,136.0,23.3733,26.1359,30.0262,0.8943,-2.7626,-4.0653,-1.4689,-6.6529,-7.7897,-5.5779,holds
+exports,R2 no 2020 in training,,3264.0,136.0,24.7208,27.4495,33.9145,0.9006,-2.7287,-4.4258,-1.1357,-9.1937,-11.049,-7.3958,holds
+exports,R3 vintages,not run: IMTS vintages not available,,,,,,,,,,,,,n/a
+exports,"R4 country-specific, 20 largest",own-country training rows only,480.0,20.0,9.7778,6.9134,10.5458,1.4143,2.8644,1.4709,4.2127,-0.768,-1.4146,-0.0685,reverses
+exports,"R4 pooled (same 20, comparison)",main model on the same 20 countries,480.0,20.0,6.7771,6.9134,10.5458,0.9803,-0.1363,-1.1198,0.9968,-3.7687,-4.8532,-2.6631,weakens
+exports,R5 coverage ratio >= 0.7,325 country-months removed,3146.0,136.0,24.8224,27.4356,30.7545,0.9048,-2.6132,-4.3291,-0.9487,-5.9321,-7.0734,-4.8709,holds
+exports,R6 hubs excluded from training,,3264.0,136.0,24.5852,27.4495,30.0986,0.8957,-2.8643,-4.5696,-1.2216,-5.5134,-6.6762,-4.4541,holds
+exports,R7 log growth by ship type,floor 1% of 2019 mean tons,3264.0,136.0,24.5109,27.4495,30.4028,0.8929,-2.9386,-4.6497,-1.2666,-5.8919,-7.049,-4.8633,holds
+exports,R8 days 1-20 of month m,,3262.0,136.0,24.3765,27.435,30.2015,0.8885,-3.0585,-4.7105,-1.4191,-5.825,-7.0611,-4.6439,holds
+exports,R9 SDDS reporters only,"main predictions, 64 countries",1536.0,64.0,9.9604,11.2016,14.3823,0.8892,-1.2411,-2.0831,-0.363,-4.4219,-5.5926,-3.2593,holds
+imports,main,,3264.0,136.0,14.623,17.2248,19.0654,0.8489,-2.6019,-3.333,-1.9185,-4.4424,-5.405,-3.4706,holds
+imports,R1 official data through m-2,,3264.0,136.0,13.7492,15.8905,18.7995,0.8652,-2.1413,-2.6357,-1.6483,-5.0503,-5.9488,-4.2001,holds
+imports,R2 no 2020 in training,,3264.0,136.0,14.9521,17.2248,22.4162,0.8681,-2.2728,-2.8123,-1.7506,-7.4641,-9.1273,-5.8726,holds
+imports,R3 vintages,not run: IMTS vintages not available,,,,,,,,,,,,,n/a
+imports,"R4 country-specific, 20 largest",own-country training rows only,480.0,20.0,9.9202,7.9185,11.5206,1.2528,2.0017,0.7398,3.4055,-1.6004,-3.3756,0.1583,reverses
+imports,"R4 pooled (same 20, comparison)",main model on the same 20 countries,480.0,20.0,6.1908,7.9185,11.5206,0.7818,-1.7276,-2.5641,-1.0364,-5.3298,-6.5835,-4.0306,holds
+imports,R5 coverage ratio >= 0.7,325 country-months removed,3146.0,136.0,14.4818,17.0529,19.0838,0.8492,-2.5711,-3.279,-1.8933,-4.602,-5.6219,-3.5544,holds
+imports,R6 hubs excluded from training,,3264.0,136.0,14.6113,17.2248,18.9167,0.8483,-2.6136,-3.3154,-1.9234,-4.3054,-5.2354,-3.3754,holds
+imports,R7 log growth by ship type,floor 1% of 2019 mean tons,3264.0,136.0,14.5591,17.2248,19.0654,0.8452,-2.6658,-3.3978,-1.9977,-4.5063,-5.4761,-3.5471,holds
+imports,R8 days 1-20 of month m,,3264.0,136.0,14.6574,17.2248,19.2343,0.8509,-2.5674,-3.3095,-1.8578,-4.5769,-5.6105,-3.5776,holds
+imports,R9 SDDS reporters only,"main predictions, 64 countries",1536.0,64.0,9.1966,10.9976,14.6867,0.8362,-1.801,-2.6616,-1.0705,-5.49,-6.8017,-4.1514,holds

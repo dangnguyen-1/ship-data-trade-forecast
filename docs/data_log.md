@@ -89,3 +89,10 @@
 - Q4 ablations (change in test MAE when a group is removed): exports: lagged official +1.416, prices +1.360, ship features +0.561; imports: lagged official +1.775, prices +1.552, ship +0.444. For the 20 largest economies, removing ship features raises MAE by +0.966 (exports) and +0.856 (imports), about 14% of their MAE. H4: removing prices hurts commodity exporters most for exports (+2.358 vs +1.360 overall), supported; for imports the 20 largest are hurt most (+2.388), not commodity exporters. Ablation changes are point estimates (no intervals specified).
 - SHAP (primary models, test rows): top features y_lag3, oil_g, y_lag3to5_avg for both flows; ship features (calls_g, ton_g, contrib_container) further down.
 - Trial log: 6 ablation variants added (14 test-period variants in total).
+
+## Robustness results (src/robustness.py), 2026-12-03
+- Main result holds (model beats persistence, month-block interval below zero) in R1, R2, R5, R6, R7, R8 and R9 for both flows. Relative MAE vs persistence: exports 0.889-0.905 (main 0.893), imports 0.836-0.868 (main 0.849). R3 not run (no IMTS vintages).
+- R4: country-specific models for the 20 largest economies are much worse than persistence (exports 1.414, imports 1.253; verdict reverses), while the pooled model on the same 20 is at 0.980 (exports, interval includes zero) and 0.782 (imports, holds). Pooling is essential.
+- R8: ship features from days 1-20 only give the same accuracy (0.889, 0.851): the nowcast could be made about ten days earlier.
+- R9: reporters only (64 SDDS countries): 0.889 and 0.836, so IMF gap-filling in IMTS is not driving the results.
+- Trial log: 14 robustness variants added (28 test-period variants in total).

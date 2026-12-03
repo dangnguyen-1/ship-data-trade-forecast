@@ -13,3 +13,17 @@ date,phase,variant,description,result,flow,primary,period
 2026-12-03,Phase 11 ablation,hist_gbm without commodity prices,,,imports,False,test 2023-2024
 2026-12-03,Phase 11 ablation,hist_gbm without lagged official data,,,imports,False,test 2023-2024
 2026-12-03,Phase 11 ablation,hist_gbm without ship features,,,imports,False,test 2023-2024
+2026-12-03,Phase 12 robustness,random_forest R1 official data through m-2,,,exports,False,test 2023-2024
+2026-12-03,Phase 12 robustness,random_forest R2 no 2020 in training,,,exports,False,test 2023-2024
+2026-12-03,Phase 12 robustness,"random_forest R4 country-specific, 20 largest",,,exports,False,test 2023-2024
+2026-12-03,Phase 12 robustness,random_forest R5 coverage ratio >= 0.7,,,exports,False,test 2023-2024
+2026-12-03,Phase 12 robustness,random_forest R6 hubs excluded from training,,,exports,False,test 2023-2024
+2026-12-03,Phase 12 robustness,random_forest R7 log growth by ship type,,,exports,False,test 2023-2024
+2026-12-03,Phase 12 robustness,random_forest R8 days 1-20 of month m,,,exports,False,test 2023-2024
+2026-12-03,Phase 12 robustness,hist_gbm R1 official data through m-2,,,imports,False,test 2023-2024
+2026-12-03,Phase 12 robustness,hist_gbm R2 no 2020 in training,,,imports,False,test 2023-2024
+2026-12-03,Phase 12 robustness,"hist_gbm R4 country-specific, 20 largest",,,imports,False,test 2023-2024
+2026-12-03,Phase 12 robustness,hist_gbm R5 coverage ratio >= 0.7,,,imports,False,test 2023-2024
+2026-12-03,Phase 12 robustness,hist_gbm R6 hubs excluded from training,,,imports,False,test 2023-2024
+2026-12-03,Phase 12 robustness,hist_gbm R7 log growth by ship type,,,imports,False,test 2023-2024
+2026-12-03,Phase 12 robustness,hist_gbm R8 days 1-20 of month m,,,imports,False,test 2023-2024

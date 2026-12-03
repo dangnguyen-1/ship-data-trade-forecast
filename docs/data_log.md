@@ -23,3 +23,7 @@
 - PortWatch fields and history as expected: proceed (Daily_Ports_Data).
 - IMTS vintages not available through the API: latest vintage throughout (D4 fallback), limitation.
 - IMF nowcasts downloadable (Monthly_TradeNow, ~180 economies): Q2 as planned, using the value indices converted to year-over-year growth; limitation that they are likely current estimates rather than as published at the time.
+
+## PortWatch full download (src/fetch_portwatch.py), 2026-12-03
+- Daily_Ports_Data for all 2,071 ports in PortWatch_ports_database: 5,981,048 rows (2,071 ports x 2,888 days), 2019-01-01 to 2026-11-27, no empty ports, none ending early. Cached in data/raw/portwatch/daily/ (not committed); manifest.csv records rows, dates and download time per port.
+- One interruption (local internet outage); resumed from the cache. Manifest entries for ports saved after the last manifest write are now filled in from the files at startup.

@@ -96,3 +96,9 @@
 - R8: ship features from days 1-20 only give the same accuracy (0.889, 0.851): the nowcast could be made about ten days earlier.
 - R9: reporters only (64 SDDS countries): 0.889 and 0.836, so IMF gap-filling in IMTS is not driving the results.
 - Trial log: 14 robustness variants added (28 test-period variants in total).
+
+## Holdout results (src/holdout.py), run once on 2026-12-03; Q2 recomputed for one non-finite value (see deviations)
+- Months 2025-01 to 2026-07, 136 countries (exports 2,583 / imports 2,584 country-months).
+- Q1: exports MAE 20.549 vs persistence 26.113 (relative 0.787; interval -6.968 to -4.122) and simple ship 23.371; imports 13.254 vs 16.075 (0.825; -3.438 to -2.214) and 16.270. Model beats both baselines. 20 largest economies: exports 6.815 vs 7.046 (0.967, interval includes zero); imports 6.860 vs 7.012 (0.978, interval includes zero): the test-period big-economy imports gain (0.78) does not carry over.
+- Q2: model better than the IMF estimates in all four comparisons: exports all -10.523 (-12.776 to -8.217), 20 largest -4.642 (-6.290 to -2.875); imports all -7.572 (-9.102 to -6.103), 20 largest -3.997 (-5.336 to -2.662). Directional accuracy model > IMF in all four. The IMF's error for the 20 largest economies rose from 6.07 (test) to 11.46 (holdout) for exports, while the model's stayed near 6.8: consistent with hindsight revision of the IMF's 2023-24 figures and/or 2025-26 shipping disruptions (tariffs, Strait of Hormuz); not separable here.
+- Trial log: 2 holdout variants (30 evaluated variants in total).

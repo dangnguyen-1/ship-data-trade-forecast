@@ -7,3 +7,9 @@ date,phase,variant,description,result,flow,primary,period
 2026-12-03,Phase 9,"random_forest {""n_estimators"": 500, ""max_depth"": 16, ""min_samples_leaf"": 5}",,,imports,False,test 2023-2024
 2026-12-03,Phase 9,"hist_gbm {""learning_rate"": 0.03, ""max_depth"": 3, ""max_iter"": 200, ""l2_regularization"": 0}",,,imports,True,test 2023-2024
 2026-12-03,Phase 9,"xgboost {""learning_rate"": 0.03, ""max_depth"": 6, ""n_estimators"": 300, ""min_child_weight"": 1, ""subsample"": 0.8, ""colsample_bytree"": 0.8}",,,imports,False,test 2023-2024
+2026-12-03,Phase 11 ablation,random_forest without commodity prices,,,exports,False,test 2023-2024
+2026-12-03,Phase 11 ablation,random_forest without lagged official data,,,exports,False,test 2023-2024
+2026-12-03,Phase 11 ablation,random_forest without ship features,,,exports,False,test 2023-2024
+2026-12-03,Phase 11 ablation,hist_gbm without commodity prices,,,imports,False,test 2023-2024
+2026-12-03,Phase 11 ablation,hist_gbm without lagged official data,,,imports,False,test 2023-2024
+2026-12-03,Phase 11 ablation,hist_gbm without ship features,,,imports,False,test 2023-2024

@@ -1,0 +1,96 @@
+flow,feature,mean_abs_shap
+exports,y_lag3,5.6947
+exports,oil_g,5.0134
+exports,y_lag3to5_avg,3.2392
+exports,oil_x_tanker,1.0603
+exports,calls_g,0.7812
+exports,nonfuel_g,0.7434
+exports,agri_g,0.7118
+exports,gas_g,0.6065
+exports,ton_g,0.5918
+exports,metals_x_drybulk,0.5334
+exports,share_tanker,0.4896
+exports,share_container,0.4167
+exports,ironore_g,0.4082
+exports,copper_g,0.3984
+exports,contrib_roro,0.3816
+exports,ton_g_other_flow,0.3614
+exports,ton_g_lag1,0.3553
+exports,log_trade_size,0.3394
+exports,share_drybulk,0.2965
+exports,gap_lag3,0.2961
+exports,contrib_container,0.2619
+exports,contrib_tanker,0.2014
+exports,ton_g_lag2,0.1934
+exports,tons_per_dollar,0.1864
+exports,contrib_drybulk,0.1808
+exports,contrib_general,0.1695
+exports,coal_g,0.1549
+exports,usd_g,0.1421
+exports,month_sin,0.1257
+exports,month_cos,0.1203
+exports,region_Latin America & Caribbean ,0.118
+exports,gscpi,0.0817
+exports,coverage_ratio,0.0459
+exports,region_Sub-Saharan Africa ,0.0287
+exports,income_High income,0.026
+exports,income_Upper middle income,0.0216
+exports,"region_Middle East, North Africa, Afghanistan & Pakistan",0.019
+exports,income_Lower middle income,0.0186
+exports,region_Europe & Central Asia,0.0145
+exports,lny_shift,0.0116
+exports,region_East Asia & Pacific,0.0083
+exports,east_asia,0.0048
+exports,income_Low income,0.0048
+exports,gap_lag3_missing,0.0005
+exports,ton_g_lag2_missing,0.0005
+exports,ton_g_lag1_missing,0.0004
+exports,region_South Asia,0.0
+exports,region_North America,0.0
+exports,lny_x_east_asia,0.0
+imports,y_lag3,4.1874
+imports,oil_g,2.8686
+imports,y_lag3to5_avg,1.5967
+imports,ton_g,1.2276
+imports,oil_x_tanker,0.9996
+imports,contrib_container,0.9229
+imports,coal_g,0.6797
+imports,gas_g,0.6594
+imports,calls_g,0.6499
+imports,gap_lag3,0.5978
+imports,ironore_g,0.5147
+imports,contrib_roro,0.5023
+imports,copper_g,0.4005
+imports,ton_g_lag1,0.3817
+imports,gscpi,0.3207
+imports,contrib_general,0.3089
+imports,share_container,0.1807
+imports,region_Latin America & Caribbean ,0.1727
+imports,agri_g,0.1342
+imports,tons_per_dollar,0.1307
+imports,ton_g_lag2,0.1258
+imports,metals_x_drybulk,0.1065
+imports,contrib_tanker,0.1007
+imports,share_tanker,0.0995
+imports,region_Europe & Central Asia,0.0984
+imports,nonfuel_g,0.0888
+imports,share_drybulk,0.0842
+imports,coverage_ratio,0.0567
+imports,log_trade_size,0.0511
+imports,contrib_drybulk,0.0475
+imports,ton_g_other_flow,0.0345
+imports,month_sin,0.0252
+imports,usd_g,0.0215
+imports,region_South Asia,0.0164
+imports,east_asia,0.0158
+imports,region_Sub-Saharan Africa ,0.0109
+imports,income_High income,0.0043
+imports,income_Lower middle income,0.0042
+imports,"region_Middle East, North Africa, Afghanistan & Pakistan",0.0033
+imports,income_Low income,0.0
+imports,lny_shift,0.0
+imports,region_North America,0.0
+imports,region_East Asia & Pacific,0.0
+imports,lny_x_east_asia,0.0
+imports,month_cos,0.0
+imports,income_Upper middle income,0.0

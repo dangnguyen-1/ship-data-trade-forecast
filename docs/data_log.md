@@ -83,3 +83,9 @@
 - 20 largest economies: exports 6.777 vs IMF 6.066 (difference +0.711; -0.028 to 1.508); imports 6.191 vs 5.815 (+0.375; -0.497 to 1.252). No clear difference, point estimates favor the IMF; IMF directional accuracy higher (0.756 vs 0.708; 0.806 vs 0.729).
 - Alternative conversion (growth of the IMF index itself) is much less accurate (exports MAE 39.4), as expected, since it includes the IMF's error in both months.
 - Fairness notes: IMF series is likely the current, revised version; country-specific method; different timing (roadmap 15.3).
+
+## Q3 and Q4 results (src/heterogeneity.py, src/explain.py), 2026-12-03
+- Q3: primary model beats persistence in 98 of 136 countries (exports; median relative MAE 0.856) and 118 of 136 (imports; 0.798). H3 not supported: in the regression on all flags (HC1), 3 of 5 predicted coefficients positive for each flow, none significant. Commodity exporters do better for exports (coefficient -0.108, p = 0.036; grouped median 0.791 vs 0.916). R2 0.110 (exports), 0.054 (imports).
+- Q4 ablations (change in test MAE when a group is removed): exports: lagged official +1.416, prices +1.360, ship features +0.561; imports: lagged official +1.775, prices +1.552, ship +0.444. For the 20 largest economies, removing ship features raises MAE by +0.966 (exports) and +0.856 (imports), about 14% of their MAE. H4: removing prices hurts commodity exporters most for exports (+2.358 vs +1.360 overall), supported; for imports the 20 largest are hurt most (+2.388), not commodity exporters. Ablation changes are point estimates (no intervals specified).
+- SHAP (primary models, test rows): top features y_lag3, oil_g, y_lag3to5_avg for both flows; ship features (calls_g, ton_g, contrib_container) further down.
+- Trial log: 6 ablation variants added (14 test-period variants in total).

@@ -1,0 +1,7 @@
+flow,ablation,features_removed,MAE_full_all,MAE_ablated_all,change_all,MAE_full_commodity exporters,MAE_ablated_commodity exporters,change_commodity exporters,MAE_full_20 largest,MAE_ablated_20 largest,change_20 largest
+exports,without commodity prices,11,24.514,25.8737,1.3598,25.3589,27.7165,2.3576,6.7771,7.7214,0.9443
+exports,without lagged official data,3,24.514,25.9296,1.4156,25.3589,26.3829,1.024,6.7771,7.6744,0.8973
+exports,without ship features,17,24.514,25.0745,0.5606,25.3589,25.8439,0.485,6.7771,7.7436,0.9665
+imports,without commodity prices,11,14.623,16.1752,1.5522,16.2756,17.6297,1.3541,6.1908,8.5787,2.3879
+imports,without lagged official data,3,14.623,16.3978,1.7748,16.2756,18.3602,2.0845,6.1908,7.4262,1.2354
+imports,without ship features,17,14.623,15.0667,0.4438,16.2756,16.4107,0.1351,6.1908,7.0466,0.8558

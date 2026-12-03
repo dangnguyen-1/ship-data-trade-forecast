@@ -48,3 +48,12 @@
 - The 136 countries account for 99.8% of 2019 trade (exports + imports) of the 164 IMTS countries.
 - Model tables: 11,152 rows per flow (136 countries x 82 months, 2020-01 to 2026-10), 46 features; target available for 10,744 rows (to 2026-07). Missing feature values at most 3.7% of rows (lagged ship features in early 2020, which need pre-2020 data).
 - Unit tests (roadmap 11.9): 5 passed, including that no feature for month m changes when official data for m - 2 to m, or ship data after m, is altered.
+
+## Model selection on the 2022 validation year (src/train.py, D9), 2026-12-03
+- Validation MAE (percentage points of year-over-year log growth), 136 countries, four quarterly retrainings in 2022:
+  exports: random forest 22.505, XGBoost 22.676, hist gradient boosting 22.865, ridge 29.126; persistence 26.929, simple ship model 30.130.
+  imports: hist gradient boosting 13.528, XGBoost 14.267, random forest 14.897, ridge 20.760; persistence 17.877, simple ship model 20.579.
+- PRIMARY MODELS (fixed from this date, before any test-period evaluation):
+  exports: random forest {"n_estimators": 500, "max_depth": 16, "min_samples_leaf": 20}
+  imports: hist gradient boosting {"learning_rate": 0.03, "max_depth": 3, "max_iter": 200, "l2_regularization": 0}
+- Full grid results: output/tables/validation_grid.csv; selection: output/models/selection.json.

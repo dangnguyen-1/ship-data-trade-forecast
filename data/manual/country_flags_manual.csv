@@ -1,0 +1,45 @@
+ISO3,flag,value,detail,source
+SGP,transshipment_hub,1,Singapore: 84% transshipment (2013),https://www.springerprofessional.de/en/transshipment-hub-port-selection-criteria-by-shipping-lines-the-/15711502
+MYS,transshipment_hub,1,"Tanjung Pelepas 92%, Port Klang 62% transshipment (2013)",https://www.springerprofessional.de/en/transshipment-hub-port-selection-criteria-by-shipping-lines-the-/15711502
+LKA,transshipment_hub,1,Colombo: 80% transshipment (2013),https://www.springerprofessional.de/en/transshipment-hub-port-selection-criteria-by-shipping-lines-the-/15711502
+MLT,transshipment_hub,1,Marsaxlokk: 95.5% transshipment,https://transport.ec.europa.eu/system/files/2016-09/2014-01-08-partim-transshipment-volumes.pdf
+ESP,transshipment_hub,1,Algeciras: 91.1% transshipment,https://transport.ec.europa.eu/system/files/2016-09/2014-01-08-partim-transshipment-volumes.pdf
+MAR,transshipment_hub,1,Tanger Med: 96.7% transshipment,http://webpark1967.sakura.ne.jp/shiba/wp-content/uploads/hpb-media/img/WCTR_paper_final.pdf
+OMN,transshipment_hub,1,"Salalah: pure transshipment hub, 65-100% (Notteboom et al. 2019)",https://www.researchgate.net/publication/330303345_The_relationship_between_transhipment_incidence_and_throughput_volatility_in_North_European_and_Mediterranean_container_ports
+PAN,transshipment_hub,1,"Balboa: pure transshipment hub, more than 90%",https://porteconomicsmanagement.org/pemp/contents/part6/ports-and-container-shipping/levels-transshipment-incidence/
+HKG,transshipment_hub,1,Port authority: transshipment about 60% of container throughput (OECD 2013 reports 30% sea-to-sea only; definitions differ),https://www.mardep.gov.hk/en/materials-and-publications/publications/hk-fact-sheet/index.html
+NLD,transshipment_hub,0,"Rotterdam: 35.9% transshipment (2013), below 50%",https://transport.ec.europa.eu/system/files/2016-09/2014-01-08-partim-transshipment-volumes.pdf
+BEL,transshipment_hub,0,"Antwerp: 29.0% transshipment (2013), below 50%",https://transport.ec.europa.eu/system/files/2016-09/2014-01-08-partim-transshipment-volumes.pdf
+ARE,transshipment_hub,0,No source stating Jebel Ali's transshipment share found (described as mixed transshipment and gateway),
+RUS,pipeline_exporter,1,Pipeline gas to the EU and UK averaged 16.0 Bcf/d in 2019 (Nord Stream and others); Druzhba crude,https://www.eia.gov/todayinenergy/detail.php?id=53379
+NOR,pipeline_exporter,1,"Gassco pipelines to the UK, Germany, France, Belgium, the Netherlands, Denmark",https://www.eia.gov/international/content/analysis/countries_long/Norway/pdf/Norway%20CAB%202024.pdf
+DZA,pipeline_exporter,1,"Pipeline gas 6% of EU gas imports in 2019 (Transmed, Medgaz)",https://www.europarl.europa.eu/RegData/etudes/BRIE/2021/690705/EPRS_BRI(2021)690705_EN.pdf
+AZE,pipeline_exporter,1,Baku-Tbilisi-Ceyhan crude pipeline to Turkiye,https://www.eia.gov/international/content/analysis/countries_long/Turkiye/
+IRQ,pipeline_exporter,1,Kirkuk-Ceyhan / KRG pipeline crude exports to Turkiye (operating 2014-2023),https://www.eia.gov/international/content/analysis/countries_long/Turkiye/
+KAZ,pipeline_exporter,1,"CPC pipeline to Novorossiysk, Russia (about 80% of crude exports); Kazakhstan-China pipeline",https://www.grc.net/single-commentary/388
+QAT,pipeline_exporter,1,Dolphin pipeline to the UAE and Oman: 22.5 bcm in 2019,https://www.aub.edu.lb/ifi/Documents/publications/Analysis/2021-2022/20210810_qatar_uae_gas_trade_balancing_geoeconomics_with_energy_security_analysis.pdf
+LBY,pipeline_exporter,1,"Greenstream gas pipeline, Mellitah (Libya) to Gela (Italy)",https://au-afrec.org/sites/default/files/2022-11/African%20Oil%20&%20Gas%20Domestic%20Market.pdf
+IRN,pipeline_exporter,1,"Gas exports by pipeline to Turkiye, Armenia, Azerbaijan and Iraq (EIA country summary)",http://large.stanford.edu/courses/2023/ph240/alammarah2/docs/eia-nov22.pdf
+MOZ,pipeline_exporter,1,"ROMPCO pipeline, Pande/Temane gas to South Africa",https://www.eia.gov/international/analysis/country/ZAF
+NGA,pipeline_exporter,1,"West African Gas Pipeline exports to Benin, Togo, Ghana",https://www.oxfordenergy.org/wpcms/wp-content/uploads/2019/01/Opportunities-for-Gas-in-Sub-Saharan-Africa-Insight-44.pdf
+EGY,pipeline_exporter,0,Arab Gas Pipeline flows almost halted (World Bank) / small quantities to Jordan (EIA); 2019 exports not documented,https://www.eia.gov/international/content/analysis/regions_of_interest/Eastern_Mediterranean/pdf/eastern-mediterranean.pdf
+AGO,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+ARE,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+AUS,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+BHR,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+BRB,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+BRN,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+CMR,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+COG,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+COL,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+CYP,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+ECU,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+GAB,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+GHA,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+GRC,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+KWT,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+MLT,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+OMN,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+PNG,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+SAU,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",
+TTO,pipeline_exporter,0,"Fuel >= 25% of exports, but no cross-border pipeline exports documented (exports by ship, or refined/re-exported products)",

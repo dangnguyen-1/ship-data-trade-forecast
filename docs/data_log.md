@@ -31,3 +31,8 @@
 ## Country-month aggregation (src/build_country_month.py), 2026-12-03
 - 17,100 country-months: 180 countries x 95 months (2019-01 to 2026-11). November 2026 has 27 days (data to 2026-11-27); flagged by days_observed.
 - Validation against the IMF's country totals in Monthly_TradeNow (same underlying port data): median ratio ours / IMF = 1.000 for imports, exports and port calls; at least 90% of months within 2% for 178 of 180 countries (imports, port calls) and 174 of 180 (exports); no country differs by more than 5% (median). The port-to-country mapping is confirmed.
+
+## IMTS full download (src/fetch_imts.py), 2026-12-03
+- 164 of the 180 PortWatch countries have IMTS data (33,784 rows, January 2018 to July 2026). No data for Taiwan and 15 territories (BES, BLM, COK, CYM, GLP, GUF, MAF, MNP, MTQ, MYT, PRI, REU, TCA, VGB, VIR).
+- All 164 countries have at least 90% of months 2019-2024 for both flows, and all series end in July 2026; estimates are not flagged (see deviations, R9).
+- IMF nowcast series: monthly_tradenow_2026-12-03.csv, 18,424 rows, 180 countries and 16 IMF groups (the script's summary line miscounts groups, whose codes are also three characters long), 2019-01 to 2026-10.

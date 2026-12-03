@@ -1,0 +1,5 @@
+flow,primary,baseline,MAE_difference,ci_lo,ci_hi,interval_below_zero
+exports,random_forest,persistence,-2.9355,-4.6116,-1.3354,True
+exports,random_forest,simple_ship,-5.8888,-7.0199,-4.8476,True
+imports,hist_gbm,persistence,-2.6019,-3.3213,-1.9212,True
+imports,hist_gbm,simple_ship,-4.4424,-5.4143,-3.4959,True

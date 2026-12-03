@@ -1,0 +1,27 @@
+flow,group,countries,n,MAE_primary,MAE_persistence,MAE_simple_ship,rel_MAE_vs_persistence
+exports,20 largest economies,20,480,6.7771,6.9134,10.5458,0.9803
+exports,other economies,116,2784,27.5721,30.9902,33.8264,0.8897
+exports,region: East Asia & Pacific,20,480,26.0885,22.6078,31.4333,1.154
+exports,region: Europe & Central Asia,33,792,15.7418,18.4146,19.7723,0.8549
+exports,region: Latin America & Caribbean ,31,744,33.883,39.3739,40.8766,0.8605
+exports,"region: Middle East, North Africa, Afghanistan & Pakistan",20,480,20.4337,22.1815,30.6309,0.9212
+exports,region: North America,2,48,4.0187,6.0068,10.1729,0.669
+exports,region: South Asia,4,96,16.1445,18.2883,21.6132,0.8828
+exports,region: Sub-Saharan Africa ,26,624,29.2687,35.5348,33.3476,0.8237
+exports,income: High income,57,1368,26.8745,28.8037,34.1153,0.933
+exports,income: Low income,8,192,39.0691,45.4655,42.2153,0.8593
+exports,income: Lower middle income,30,720,21.5117,24.977,26.7626,0.8613
+exports,income: Upper middle income,41,984,20.5891,23.8607,25.6002,0.8629
+imports,20 largest economies,20,480,6.1908,7.9185,11.5206,0.7818
+imports,other economies,116,2784,16.0768,18.8294,20.3662,0.8538
+imports,region: East Asia & Pacific,20,480,15.8379,16.7424,21.7567,0.946
+imports,region: Europe & Central Asia,33,792,10.455,11.7476,15.746,0.89
+imports,region: Latin America & Caribbean ,31,744,15.9159,21.1188,20.9566,0.7536
+imports,"region: Middle East, North Africa, Afghanistan & Pakistan",20,480,13.4255,15.0122,15.8443,0.8943
+imports,region: North America,2,48,3.5933,4.4074,8.2242,0.8153
+imports,region: South Asia,4,96,9.9668,12.4796,14.4183,0.7986
+imports,region: Sub-Saharan Africa ,26,624,19.9229,23.323,22.98,0.8542
+imports,income: High income,57,1368,12.8123,15.5121,18.5842,0.826
+imports,income: Low income,8,192,30.2161,32.7367,35.0547,0.923
+imports,income: Lower middle income,30,720,15.0775,18.0167,17.6922,0.8369
+imports,income: Upper middle income,41,984,13.7651,15.9999,17.6192,0.8603

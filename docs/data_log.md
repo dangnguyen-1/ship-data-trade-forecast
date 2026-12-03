@@ -69,3 +69,10 @@
 - Small island developing states: UN-OHRLLS list (data/manual/sids_un.csv), 25 in the sample.
 - Transshipment hubs and pipeline exporters: documented decisions for all 12 hub and 32 pipeline candidates, with sources (data/manual/country_flags_manual.csv). Hubs (9): SGP, MYS, LKA, MLT, ESP, MAR, OMN, PAN, HKG; not NLD (35.9%), BEL (29.0%), ARE (no source with a share). Pipeline exporters (11): RUS, NOR, DZA, AZE, KAZ, QAT, LBY, IRN, IRQ, MOZ, NGA; not EGY (2019 exports not documented) or the other fuel-heavy exporters (by ship). Canada exports by pipeline but its fuel share (22%) is below the pre-registered 25% condition, so it is not flagged.
 - Assembled by src/assemble_flags.py. A country lacking the data for a rule gets 0 for that rule, with the gap recorded in missing_data.
+
+## Q1 test-period results (src/train.py --stage test, src/evaluate.py), 2026-12-03
+- 3,264 country-months per flow (136 countries x 24 months), every method on the same rows.
+- Exports: primary random forest MAE 24.514 (RMSE 49.95); persistence 27.449; simple ship model 30.403. Relative MAE 0.893 vs persistence, 0.806 vs simple ship. MAE difference vs persistence -2.936 (95% month-block interval -4.612 to -1.335); vs simple ship -5.889 (-7.020 to -4.848). H1 supported.
+- Imports: primary hist gradient boosting MAE 14.623 (RMSE 24.00); persistence 17.225; simple ship 19.065. Relative MAE 0.849 and 0.767. Differences -2.602 (-3.321 to -1.921) and -4.442 (-5.414 to -3.496). H1 supported.
+- 20 largest economies: exports MAE 6.78 vs persistence 6.91 (relative 0.98); imports 6.19 vs 7.92 (0.78). Other 116: exports 0.89, imports 0.85.
+- Trial log: 8 test-period variants (4 models x 2 flows).

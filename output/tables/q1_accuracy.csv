@@ -1,0 +1,13 @@
+flow,method,primary,n,MAE,RMSE,directional_accuracy,rel_MAE_vs_persistence,rel_MAE_vs_simple_ship
+exports,ridge,False,3264,25.6936,50.3862,0.5836,0.936,0.8451
+exports,random_forest,True,3264,24.514,49.9494,0.6575,0.8931,0.8063
+exports,hist_gbm,False,3264,24.352,50.2076,0.6434,0.8872,0.801
+exports,xgboost,False,3264,24.4205,50.3622,0.636,0.8897,0.8032
+exports,persistence,False,3264,27.4495,57.8367,0.6431,1.0,0.9029
+exports,simple_ship,False,3264,30.4028,57.0818,0.4724,1.1076,1.0
+imports,ridge,False,3264,15.9525,24.3714,0.5692,0.9261,0.8367
+imports,random_forest,False,3264,15.2128,24.4071,0.6559,0.8832,0.7979
+imports,hist_gbm,True,3264,14.623,24.0,0.6501,0.8489,0.767
+imports,xgboost,False,3264,14.9402,24.1316,0.6584,0.8674,0.7836
+imports,persistence,False,3264,17.2248,27.8172,0.6373,1.0,0.9035
+imports,simple_ship,False,3264,19.0654,28.1975,0.5368,1.1069,1.0

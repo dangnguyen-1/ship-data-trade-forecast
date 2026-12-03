@@ -228,3 +228,4 @@ __marimo__/
 data/raw/
 data/interim/
 data/processed/*.parquet
+output/predictions/*.parquet

@@ -62,5 +62,3 @@
 ## SDDS subscribers for R9 (data/manual/sdds_subscribers.csv), 2026-12-03
 - Source: IMF Dissemination Standards Bulletin Board (dsbb.imf.org), SDDS and SDDS Plus country lists, copied from the website on 2026-12-03 (country codes taken from each country's DSBB page link). 48 SDDS subscribers (the euro area aggregate excluded) and 32 SDDS Plus adherents (consistent with the IMF's statement that Mauritius, March 2026, was the 32nd). Both tiers count as reporters for R9. Saved before any test-period result was evaluated.
 
-## SDDS subscribers for R9 (data/manual/sdds_subscribers.csv), 2026-12-03
-- Source: IMF Dissemination Standards Bulletin Board (dsbb.imf.org), SDDS and SDDS Plus country lists, copied from the website on 2026-12-03 (country codes taken from each country's DSBB page link). 48 SDDS subscribers (the euro area aggregate excluded) and 32 SDDS Plus adherents (consistent with the IMF's statement that Mauritius, March 2026, was the 32nd). Both tiers count as reporters for R9. Saved before any test-period result was evaluated.

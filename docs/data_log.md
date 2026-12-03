@@ -36,3 +36,9 @@
 - 164 of the 180 PortWatch countries have IMTS data (33,784 rows, January 2018 to July 2026). No data for Taiwan and 15 territories (BES, BLM, COK, CYM, GLP, GUF, MAF, MNP, MTQ, MYT, PRI, REU, TCA, VGB, VIR).
 - All 164 countries have at least 90% of months 2019-2024 for both flows, and all series end in July 2026; estimates are not flagged (see deviations, R9).
 - IMF nowcast series: monthly_tradenow_2026-12-03.csv, 18,424 rows, 180 countries and 16 IMF groups (the script's summary line miscounts groups, whose codes are also three characters long), 2019-01 to 2026-10.
+
+## Supporting data (src/fetch_supporting.py), 2026-12-03
+- Commodity prices: IMF PCPS (SDMX 3.0, IMF.RES/PCPS), DATA_TRANSFORMATION = INDEX (the dataflow also has INDEX_PCH, INDEX_PCHY and USD; growth rates are computed in the project, so only INDEX is used). POILAPSP, PNGAS, PCOAL, PIORECR, PCOPP, PAGRI, PNFUEL, 2017-01 to 2026-10.
+- Broad dollar index: FRED DTWEXBGS (daily), monthly average, to 2026-11.
+- GSCPI: New York Fed gscpi_data.xlsx, which is served in the old Excel format (.xls) despite its name; read with xlrd. 1998-01 to 2026-10. The New York Fed re-estimates the full history with each release (limitation: current vintage, as with IMTS).
+- Lunar New Year dates 2018-2026: data/manual/lunar_new_year.csv (hand-entered).

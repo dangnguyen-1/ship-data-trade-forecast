@@ -95,11 +95,14 @@ def quarters(start, end):
     return pd.date_range(start, end, freq="QS")
 
 
-def run_scheme(table, features, model_type, params, quarter_starts):
-    """Predictions for every country-month in the given quarters (13.1)."""
+def run_scheme(table, features, model_type, params, quarter_starts, train_filter=None):
+    """Predictions for every country-month in the given quarters (13.1). train_filter (optional, robustness checks)
+    is a function of the training rows returning the rows to keep."""
     out = []
     for m0 in quarter_starts:
         train = table[(table["month"] <= m0 - pd.DateOffset(months=config.OFFICIAL_LAG)) & table["y"].notna()]
+        if train_filter is not None:
+            train = train[train_filter(train)]
         pred_rows = table[(table["month"] >= m0) & (table["month"] < m0 + pd.DateOffset(months=3))]
         if pred_rows.empty:
             continue

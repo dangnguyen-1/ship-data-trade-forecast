@@ -42,3 +42,9 @@
 - Broad dollar index: FRED DTWEXBGS (daily), monthly average, to 2026-11.
 - GSCPI: New York Fed gscpi_data.xlsx, which is served in the old Excel format (.xls) despite its name; read with xlrd. 1998-01 to 2026-10. The New York Fed re-estimates the full history with each release (limitation: current vintage, as with IMTS).
 - Lunar New Year dates 2018-2026: data/manual/lunar_new_year.csv (hand-entered).
+
+## Country sample and features (src/build_features.py), 2026-12-03
+- D5 sample: 136 of 180 PortWatch countries. Excluded: 16 without IMTS data (Taiwan and 15 territories), 28 with fewer than 30 port calls per month on average 2019-2024 (mostly small islands). Full list with reasons: output/tables/country_sample.csv.
+- The 136 countries account for 99.8% of 2019 trade (exports + imports) of the 164 IMTS countries.
+- Model tables: 11,152 rows per flow (136 countries x 82 months, 2020-01 to 2026-10), 46 features; target available for 10,744 rows (to 2026-07). Missing feature values at most 3.7% of rows (lagged ship features in early 2020, which need pre-2020 data).
+- Unit tests (roadmap 11.9): 5 passed, including that no feature for month m changes when official data for m - 2 to m, or ship data after m, is altered.

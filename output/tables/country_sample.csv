@@ -1,0 +1,181 @@
+ISO3,included,reason,official_coverage_exports,official_coverage_imports,avg_port_calls_2019_2024
+ABW,False,fewer than 30 port calls per month on average,1.0,1.0,26.7083
+AGO,True,,1.0,1.0,160.7778
+AIA,False,fewer than 30 port calls per month on average,1.0,1.0,8.4722
+ALB,True,,1.0,1.0,42.7639
+ARE,True,,1.0,1.0,1919.3194
+ARG,True,,1.0,1.0,712.8333
+ASM,False,fewer than 30 port calls per month on average,1.0,1.0,11.9167
+ATG,True,,1.0,1.0,38.5556
+AUS,True,,1.0,1.0,2197.3472
+AZE,True,,1.0,1.0,135.1111
+BEL,True,,1.0,1.0,2813.375
+BEN,True,,1.0,1.0,75.9306
+BES,False,no official trade data (IMTS),0.0,0.0,46.0694
+BGD,True,,1.0,1.0,228.75
+BGR,True,,1.0,1.0,176.3889
+BHR,True,,1.0,1.0,132.4722
+BHS,True,,1.0,1.0,192.5139
+BLM,False,no official trade data (IMTS),0.0,0.0,11.4861
+BLZ,False,fewer than 30 port calls per month on average,1.0,1.0,21.8056
+BRA,True,,1.0,1.0,2780.0694
+BRB,True,,1.0,1.0,57.9028
+BRN,True,,1.0,1.0,44.1667
+CAN,True,,1.0,1.0,1013.875
+CHL,True,,1.0,1.0,604.1389
+CHN,True,,1.0,1.0,21999.1944
+CIV,True,,1.0,1.0,156.0972
+CMR,True,,1.0,1.0,106.5556
+COD,True,,1.0,1.0,44.1389
+COG,True,,1.0,1.0,80.6667
+COK,False,no official trade data (IMTS),0.0,0.0,3.2639
+COL,True,,1.0,1.0,620.8611
+COM,False,fewer than 30 port calls per month on average,1.0,1.0,15.2083
+CPV,True,,1.0,1.0,124.1111
+CRI,True,,1.0,1.0,161.6389
+CUB,True,,1.0,1.0,116.1944
+CUW,True,,1.0,1.0,43.4583
+CYM,False,no official trade data (IMTS),0.0,0.0,20.4167
+CYP,True,,1.0,1.0,209.6389
+DEU,True,,1.0,1.0,2221.4444
+DJI,True,,1.0,1.0,106.0278
+DMA,False,fewer than 30 port calls per month on average,1.0,1.0,21.0556
+DNK,True,,1.0,1.0,951.7222
+DOM,True,,1.0,1.0,271.8333
+DZA,True,,1.0,1.0,433.6944
+ECU,True,,1.0,1.0,260.2083
+EGY,True,,1.0,1.0,799.3472
+ERI,False,fewer than 30 port calls per month on average,1.0,1.0,7.7361
+ESP,True,,1.0,1.0,3638.7917
+EST,True,,1.0,1.0,276.5694
+FIN,True,,1.0,1.0,958.2778
+FJI,True,,1.0,1.0,69.5694
+FRA,True,,1.0,1.0,1588.7222
+FRO,False,fewer than 30 port calls per month on average,1.0,1.0,21.5694
+FSM,False,fewer than 30 port calls per month on average,1.0,1.0,16.5972
+GAB,True,,1.0,1.0,63.75
+GBR,True,,1.0,1.0,3552.2917
+GEO,True,,1.0,1.0,120.5278
+GHA,True,,1.0,1.0,159.1389
+GIB,True,,1.0,1.0,69.3889
+GIN,True,,1.0,1.0,97.8194
+GLP,False,no official trade data (IMTS),0.0,0.0,61.9861
+GMB,False,fewer than 30 port calls per month on average,1.0,1.0,15.3611
+GNB,False,fewer than 30 port calls per month on average,1.0,1.0,14.8889
+GNQ,True,,1.0,1.0,49.3889
+GRC,True,,1.0,1.0,1257.1111
+GRD,True,,1.0,1.0,30.7083
+GTM,True,,1.0,1.0,219.5833
+GUF,False,no official trade data (IMTS),0.0,0.0,18.8889
+GUM,False,fewer than 30 port calls per month on average,1.0,1.0,26.9861
+GUY,True,,1.0,1.0,121.4861
+HKG,True,,1.0,1.0,1369.0
+HND,True,,1.0,1.0,137.6528
+HRV,True,,1.0,1.0,125.25
+HTI,True,,1.0,1.0,66.625
+IDN,True,,1.0,1.0,5699.6944
+IND,True,,1.0,1.0,2584.625
+IRL,True,,1.0,1.0,395.1944
+IRN,True,,1.0,1.0,364.6944
+IRQ,True,,1.0,1.0,207.9861
+ISL,True,,1.0,1.0,78.1528
+ISR,True,,1.0,1.0,432.3333
+ITA,True,,1.0,1.0,2560.0972
+JAM,True,,1.0,1.0,247.7361
+JOR,True,,1.0,1.0,75.9028
+JPN,True,,1.0,1.0,24702.1667
+KAZ,True,,1.0,1.0,84.6667
+KEN,True,,1.0,1.0,128.7222
+KHM,True,,1.0,1.0,71.5417
+KIR,False,fewer than 30 port calls per month on average,1.0,1.0,6.25
+KNA,True,,1.0,1.0,33.2778
+KOR,True,,1.0,1.0,5365.8194
+KWT,True,,1.0,1.0,210.5
+LBN,True,,1.0,1.0,177.0972
+LBR,True,,1.0,1.0,30.25
+LBY,True,,1.0,1.0,210.3611
+LCA,True,,1.0,1.0,55.2083
+LKA,True,,1.0,1.0,363.9583
+LTU,True,,1.0,1.0,302.5139
+LVA,True,,1.0,1.0,385.6389
+MAC,False,fewer than 30 port calls per month on average,1.0,1.0,25.9583
+MAF,False,no official trade data (IMTS),0.0,0.0,15.3333
+MAR,True,,1.0,1.0,812.1667
+MDA,False,fewer than 30 port calls per month on average,1.0,1.0,19.4444
+MDG,True,,1.0,1.0,57.1111
+MDV,True,,1.0,1.0,48.8611
+MEX,True,,1.0,1.0,1122.7917
+MHL,False,fewer than 30 port calls per month on average,1.0,1.0,13.0972
+MLT,True,,1.0,1.0,317.2222
+MMR,True,,1.0,1.0,124.9167
+MNE,False,fewer than 30 port calls per month on average,1.0,1.0,22.0833
+MNP,False,no official trade data (IMTS),0.0,0.0,17.7083
+MOZ,True,,1.0,1.0,160.2639
+MRT,True,,1.0,1.0,72.0278
+MSR,False,fewer than 30 port calls per month on average,1.0,1.0,7.25
+MTQ,False,no official trade data (IMTS),0.0,0.0,51.1389
+MUS,True,,1.0,1.0,76.8611
+MYS,True,,1.0,1.0,2878.9861
+MYT,False,no official trade data (IMTS),0.0,0.0,11.7639
+NAM,True,,1.0,1.0,50.5972
+NCL,True,,1.0,1.0,67.8333
+NGA,True,,1.0,1.0,361.6944
+NIC,True,,1.0,1.0,39.3611
+NLD,True,,1.0,1.0,4994.1389
+NOR,True,,1.0,1.0,2306.5139
+NRU,False,fewer than 30 port calls per month on average,1.0,1.0,2.2778
+NZL,True,,1.0,1.0,493.875
+OMN,True,,1.0,1.0,347.7917
+PAK,True,,1.0,1.0,203.1667
+PAN,True,,1.0,1.0,789.4861
+PER,True,,1.0,1.0,406.7778
+PHL,True,,1.0,1.0,1742.4861
+PLW,False,fewer than 30 port calls per month on average,1.0,1.0,4.9861
+PNG,True,,1.0,1.0,216.6111
+POL,True,,1.0,1.0,715.4444
+PRI,False,no official trade data (IMTS),0.0,0.0,125.9583
+PRT,True,,1.0,1.0,819.7778
+PYF,True,,1.0,1.0,47.0833
+QAT,True,,1.0,1.0,367.125
+REU,False,no official trade data (IMTS),0.0,0.0,39.7639
+ROU,True,,1.0,1.0,384.9861
+RUS,True,,1.0,1.0,3575.0417
+SAU,True,,1.0,1.0,1052.8611
+SDN,True,,1.0,1.0,77.6389
+SEN,True,,1.0,1.0,132.3056
+SGP,True,,1.0,1.0,4070.3889
+SLB,True,,1.0,1.0,35.9722
+SLE,True,,1.0,1.0,47.1667
+SLV,True,,1.0,1.0,56.3056
+SOM,True,,1.0,1.0,56.3056
+STP,False,fewer than 30 port calls per month on average,1.0,1.0,2.0278
+SUR,True,,1.0,1.0,57.7083
+SVN,True,,1.0,1.0,113.8056
+SWE,True,,1.0,1.0,1394.9028
+SXM,True,,1.0,1.0,66.1667
+SYC,False,fewer than 30 port calls per month on average,1.0,1.0,16.7222
+SYR,False,fewer than 30 port calls per month on average,1.0,1.0,18.6111
+TCA,False,no official trade data (IMTS),0.0,0.0,20.7778
+TGO,True,,1.0,1.0,115.625
+THA,True,,1.0,1.0,1930.2222
+TKM,True,,1.0,1.0,68.9861
+TLS,False,fewer than 30 port calls per month on average,1.0,1.0,10.6806
+TON,False,fewer than 30 port calls per month on average,1.0,1.0,19.875
+TTO,True,,1.0,1.0,236.4583
+TUN,True,,1.0,1.0,233.4306
+TUR,True,,1.0,1.0,4513.8889
+TUV,False,fewer than 30 port calls per month on average,1.0,1.0,2.9028
+TWN,False,no official trade data (IMTS),0.0,0.0,2313.8889
+TZA,True,,1.0,1.0,108.9306
+UKR,True,,1.0,1.0,433.4306
+URY,True,,1.0,1.0,138.7639
+USA,True,,1.0,1.0,5761.0556
+VCT,True,,1.0,1.0,37.6389
+VEN,True,,1.0,1.0,172.6944
+VGB,False,no official trade data (IMTS),0.0,0.0,27.1667
+VIR,False,no official trade data (IMTS),0.0,0.0,131.9583
+VNM,True,,1.0,1.0,2891.5972
+VUT,False,fewer than 30 port calls per month on average,1.0,1.0,15.7639
+WSM,False,fewer than 30 port calls per month on average,1.0,1.0,15.875
+YEM,True,,1.0,1.0,80.7917
+ZAF,True,,1.0,1.0,643.2917

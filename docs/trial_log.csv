@@ -27,3 +27,5 @@ date,phase,variant,description,result,flow,primary,period
 2026-12-03,Phase 12 robustness,hist_gbm R6 hubs excluded from training,,,imports,False,test 2023-2024
 2026-12-03,Phase 12 robustness,hist_gbm R7 log growth by ship type,,,imports,False,test 2023-2024
 2026-12-03,Phase 12 robustness,hist_gbm R8 days 1-20 of month m,,,imports,False,test 2023-2024
+2026-12-03,Holdout,"random_forest {""n_estimators"": 500, ""max_depth"": 16, ""min_samples_leaf"": 20}",,,exports,True,holdout 2025+
+2026-12-03,Holdout,"hist_gbm {""learning_rate"": 0.03, ""max_depth"": 3, ""max_iter"": 200, ""l2_regularization"": 0}",,,imports,True,holdout 2025+

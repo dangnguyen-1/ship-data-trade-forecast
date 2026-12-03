@@ -1,0 +1,5 @@
+flow,sample,primary,countries,n,first_month,last_month,MAE_model,RMSE_model,directional_accuracy_model,MAE_persistence,RMSE_persistence,directional_accuracy_persistence,MAE_simple_ship,RMSE_simple_ship,directional_accuracy_simple_ship,rel_MAE_vs_persistence,rel_MAE_vs_simple_ship,diff_vs_persistence,ci_lo_persistence,ci_hi_persistence,diff_vs_simple_ship,ci_lo_simple_ship,ci_hi_simple_ship
+exports,all,random_forest,136,2583,2025-01-01,2026-07-01,20.5486,36.5685,0.6852,26.1131,49.8073,0.6636,23.3708,40.0076,0.6295,0.7869,0.8792,-5.5644,-6.9676,-4.1218,-2.8221,-3.7012,-1.8555
+exports,20 largest economies,random_forest,20,380,2025-01-01,2026-07-01,6.8152,9.3033,0.8237,7.0455,9.6058,0.7789,9.9501,13.092,0.6579,0.9673,0.6849,-0.2303,-0.8129,0.3591,-3.1349,-3.8992,-2.2424
+imports,all,hist_gbm,136,2584,2025-01-01,2026-07-01,13.2544,20.6605,0.7446,16.0746,25.4801,0.7063,16.2699,27.1317,0.6827,0.8246,0.8147,-2.8202,-3.4384,-2.2136,-3.0155,-3.5986,-2.4579
+imports,20 largest economies,hist_gbm,20,380,2025-01-01,2026-07-01,6.86,8.9818,0.8079,7.0124,9.2796,0.7868,10.6383,13.5732,0.7,0.9783,0.6448,-0.1524,-0.6211,0.2739,-3.7782,-4.6819,-2.9241

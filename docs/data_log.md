@@ -6,3 +6,20 @@
 - Pilot ports (Shanghai, Rotterdam, Santos, Yokohama, Los Angeles-Long Beach): 2,888 daily rows each, 2019-01-01 to 2026-11-27, no missing days.
 - Port names must be matched with the country: "Santos" also matches General Santos, Philippines.
 - Other services found on the server: Monthly_TradeNow (to check: possibly the IMF trade nowcasts, Q2), PortWatch_countries_database, Daily_Trade_Data_WLD.
+
+## Pilot, steps 2-3: IMF data (2026-12-03)
+- IMTS via the IMF SDMX 3.0 API: https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/IMTS/1.0.0/{COUNTRY}.{INDICATOR}.{COUNTERPART}.{FREQ}, several values joined with "+". Exports XG_FOB_USD, imports MG_CIF_USD, partner World G001, monthly M. CSV via Accept: application/vnd.sdmx.data+csv;version=2.0.0. OBS_VALUE in US dollars (SCALE 6 is the display unit). No API key needed.
+- Vintages: includeHistory=true returned one value per country-month (one publication date, 2026-10-31). D4: latest vintage used throughout unless the portal's Vintage selector provides earlier releases; stated as a limitation.
+- Latest month for the six pilot countries: July 2026 (about four months' lag in December 2026).
+- IMF nowcasts (Q2): PortWatch service Monthly_TradeNow, about 180 economies and IMF regional groups, monthly 2019-01 to 2026-10. Value and volume indices of exports and imports (2024 = 100) plus country totals of ship port calls and tons by type. It is an estimate, not spliced official data: e.g. Brazil 2022 exports 116.6 vs official 99.2; Japan 2025 98.3 vs 104.3; Albania far off (2019: 23.5 vs 74.6). Likely produced with the current model and data rather than as published at the time (limitation).
+
+## Pilot, step 4: sanity check (2026-12-03)
+- Correlation of year-over-year growth with official export value (IMTS), from Monthly_TradeNow country totals:
+  - raw ship export tons, 2023-24: ALB 0.44, BRA 0.42, DEU -0.17, IND 0.63, JPN -0.19, ZAF 0.12; 2020-25: 0.08, 0.02, 0.40, 0.40, 0.51, 0.44.
+  - IMF value estimate, 2023-24: 0.39, 0.27, -0.21, 0.62, 0.20, 0.60; 2020-25: 0.34, 0.75, 0.60, 0.80, 0.81, 0.83.
+- Interpretation: the data and country mapping are sound (the IMF's value estimate tracks official exports closely over 2020-25 for large economies). Raw tons track dollar values poorly where prices move (Brazil 0.02 vs 0.75), consistent with H4. 2020-25 correlations are driven largely by the pandemic swings; in the calmer 2023-24 test period signal is weak even for the IMF estimate, so modest gains over baselines are expected.
+
+## Pilot decisions (roadmap 6.5)
+- PortWatch fields and history as expected: proceed (Daily_Ports_Data).
+- IMTS vintages not available through the API: latest vintage throughout (D4 fallback), limitation.
+- IMF nowcasts downloadable (Monthly_TradeNow, ~180 economies): Q2 as planned, using the value indices converted to year-over-year growth; limitation that they are likely current estimates rather than as published at the time.

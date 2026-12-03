@@ -229,3 +229,4 @@ data/raw/
 data/interim/
 data/processed/*.parquet
 output/predictions/*.parquet
+run_all_log.txt

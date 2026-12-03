@@ -71,6 +71,7 @@ def main():
             q1.append(row)
 
         ev2 = p.dropna(subset=["y", "pred", "imf_g"])
+        ev2 = ev2[np.isfinite(ev2["imf_g"])]
         for label, g in (("all", ev2), ("20 largest economies", ev2[ev2["ISO3"].isin(big)])):
             y = g["y"].to_numpy()
             d, lo, hi = month_bootstrap(g, "pred", "imf_g", rng)

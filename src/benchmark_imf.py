@@ -54,6 +54,7 @@ def main():
         tbl = pd.read_parquet(config.PROCESSED / f"model_table_{flow}.parquet")
         big = set(tbl.groupby("ISO3")["log_trade_size"].first().nlargest(20).index)
         m = p.merge(imf_growth(flow, imts), on=["ISO3", "month"], how="inner").dropna(subset=["y", pc, "imf_g", "imf_g_index"])
+        m = m[np.isfinite(m["imf_g"]) & np.isfinite(m["imf_g_index"])]
         if m.empty:
             raise SystemExit(f"{flow}: no country-months where both the model and the IMF have a value; check the IMF file.")
         for label, g in (("all overlapping", m), ("20 largest economies", m[m["ISO3"].isin(big)])):

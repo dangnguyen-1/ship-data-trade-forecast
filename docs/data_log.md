@@ -27,3 +27,7 @@
 ## PortWatch full download (src/fetch_portwatch.py), 2026-12-03
 - Daily_Ports_Data for all 2,071 ports in PortWatch_ports_database: 5,981,048 rows (2,071 ports x 2,888 days), 2019-01-01 to 2026-11-27, no empty ports, none ending early. Cached in data/raw/portwatch/daily/ (not committed); manifest.csv records rows, dates and download time per port.
 - One interruption (local internet outage); resumed from the cache. Manifest entries for ports saved after the last manifest write are now filled in from the files at startup.
+
+## Country-month aggregation (src/build_country_month.py), 2026-12-03
+- 17,100 country-months: 180 countries x 95 months (2019-01 to 2026-11). November 2026 has 27 days (data to 2026-11-27); flagged by days_observed.
+- Validation against the IMF's country totals in Monthly_TradeNow (same underlying port data): median ratio ours / IMF = 1.000 for imports, exports and port calls; at least 90% of months within 2% for 178 of 180 countries (imports, port calls) and 174 of 180 (exports); no country differs by more than 5% (median). The port-to-country mapping is confirmed.

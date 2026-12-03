@@ -1,0 +1,17 @@
+flow,sample,method,countries,n,MAE,RMSE,directional_accuracy
+exports,all overlapping,primary (random_forest),136,3264,24.514,49.9494,0.6575
+exports,all overlapping,"IMF estimate (rebased, 15.1)",136,3264,27.1981,47.7015,0.7056
+exports,all overlapping,IMF estimate (index growth),136,3264,39.4229,67.4714,0.572
+exports,all overlapping,persistence,136,3264,27.4495,57.8367,0.6431
+exports,20 largest economies,primary (random_forest),20,480,6.7771,9.2988,0.7083
+exports,20 largest economies,"IMF estimate (rebased, 15.1)",20,480,6.0664,8.2484,0.7562
+exports,20 largest economies,IMF estimate (index growth),20,480,9.5857,12.3213,0.625
+exports,20 largest economies,persistence,20,480,6.9134,9.4285,0.7083
+imports,all overlapping,primary (hist_gbm),136,3264,14.623,24.0,0.6501
+imports,all overlapping,"IMF estimate (rebased, 15.1)",136,3264,16.3248,24.4152,0.7233
+imports,all overlapping,IMF estimate (index growth),136,3264,23.6835,35.5771,0.6106
+imports,all overlapping,persistence,136,3264,17.2248,27.8172,0.6373
+imports,20 largest economies,primary (hist_gbm),20,480,6.1908,8.8871,0.7292
+imports,20 largest economies,"IMF estimate (rebased, 15.1)",20,480,5.8154,7.8914,0.8062
+imports,20 largest economies,IMF estimate (index growth),20,480,9.392,12.2232,0.6896
+imports,20 largest economies,persistence,20,480,7.9185,11.3521,0.6917

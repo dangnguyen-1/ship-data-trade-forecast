@@ -76,3 +76,10 @@
 - Imports: primary hist gradient boosting MAE 14.623 (RMSE 24.00); persistence 17.225; simple ship 19.065. Relative MAE 0.849 and 0.767. Differences -2.602 (-3.321 to -1.921) and -4.442 (-5.414 to -3.496). H1 supported.
 - 20 largest economies: exports MAE 6.78 vs persistence 6.91 (relative 0.98); imports 6.19 vs 7.92 (0.78). Other 116: exports 0.89, imports 0.85.
 - Trial log: 8 test-period variants (4 models x 2 flows).
+
+## Q2 results (src/benchmark_imf.py), 2026-12-03
+- IMF estimates (Monthly_TradeNow value indices) converted per roadmap 15.1: index rebased to the official 2024 average, growth against the official value 12 months earlier. All 136 sample countries overlap (3,264 country-months per flow).
+- All countries: exports MAE primary 24.514 vs IMF 27.198 (difference -2.684, 95% month-block interval -4.818 to -0.548); imports 14.623 vs 16.325 (-1.702; -3.019 to -0.381). Model better on MAE. RMSE: exports 49.95 vs 47.70 (IMF lower), imports 24.00 vs 24.42. Directional accuracy: IMF higher (exports 0.706 vs 0.657; imports 0.723 vs 0.650).
+- 20 largest economies: exports 6.777 vs IMF 6.066 (difference +0.711; -0.028 to 1.508); imports 6.191 vs 5.815 (+0.375; -0.497 to 1.252). No clear difference, point estimates favor the IMF; IMF directional accuracy higher (0.756 vs 0.708; 0.806 vs 0.729).
+- Alternative conversion (growth of the IMF index itself) is much less accurate (exports MAE 39.4), as expected, since it includes the IMF's error in both months.
+- Fairness notes: IMF series is likely the current, revised version; country-specific method; different timing (roadmap 15.3).

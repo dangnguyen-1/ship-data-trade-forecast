@@ -1,0 +1,9 @@
+flow,sample,comparison,MAE_difference,ci_lo,ci_hi,verdict
+exports,all overlapping,primary - imf_g,-2.6841,-4.8177,-0.5478,model better
+exports,all overlapping,primary - imf_g_index,-14.9089,-15.9171,-13.9187,model better
+exports,20 largest economies,primary - imf_g,0.7107,-0.0282,1.5084,no clear difference
+exports,20 largest economies,primary - imf_g_index,-2.8086,-3.8064,-1.8378,model better
+imports,all overlapping,primary - imf_g,-1.7018,-3.0185,-0.3809,model better
+imports,all overlapping,primary - imf_g_index,-9.0605,-9.7519,-8.3596,model better
+imports,20 largest economies,primary - imf_g,0.3754,-0.4973,1.2524,no clear difference
+imports,20 largest economies,primary - imf_g_index,-3.2011,-4.3459,-2.0792,model better
